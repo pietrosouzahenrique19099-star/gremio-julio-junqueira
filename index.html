@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Grêmio Estudantil | Júlio Junqueira</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#eef2f8;
+}
+header{
+    background:linear-gradient(135deg,#003c8f,#0066ff);
+    color:white;
+    padding:50px 20px;
+    text-align:center;
+}
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+nav a{
+    text-decoration:none;
+    color:#003c8f;
+    font-weight:600;
+}
+section{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+h2{
+    color:#003c8f;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+input, textarea, select{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+button{
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    background:#004bb5;
+}
+footer{
+    background:#003c8f;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+.aviso{
+    background:#e3f2ff;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Grêmio Estudantil</h1>
+<p>Colégio Estadual do Campo de Júlio Junqueira</p>
+</header>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#formulario">Fale Conosco</a>
+<a href="#bullying">Bullying</a>
+</nav>
+
+<section id="sobre">
+<div class="card">
+<h2>💙 Nossa Missão</h2>
+<p>
+Este site é um espaço seguro para os alunos se expressarem.
+Aqui você pode enviar ideias, opiniões, reclamações e denúncias
+de forma anônima e respeitosa.
+</p>
+</div>
+</section><section id="bullying">
+<div class="card">
+<h2>🚨 Sofre bullying?</h2>
+<p>
+Você não está sozinho(a). Denunciar é um ato de coragem.
+Sua mensagem será recebida apenas pelo Grêmio.
+</p>
+</div>
+</section>
+
+<section id="formulario">
+<div class="card">
+<h2>📩 Enviar Mensagem</h2>
+
+<div class="aviso">
+🔒 Você pode enviar de forma <b>anônima</b>.  
+Nenhuma informação pessoal é obrigatória.
+</div>
+
+<form onsubmit="enviarMensagem(event)">
+<select required>
+<option value="">Tipo de mensagem</option>
+<option>Denúncia de Bullying</option>
+<option>Ideia</option>
+<option>Reclamação</option>
+<option>Opinião</option>
+</select>
+
+<input type="text" placeholder="Nome (opcional)">
+
+<textarea rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+<button type="submit">Enviar Mensagem</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+© 2025 - Grêmio Estudantil | Júlio Junqueira
+</footer>
+
+<script>
+function enviarMensagem(event){
+    event.preventDefault();
+    alert("Mensagem enviada com sucesso 💙");
+}
+</script>
+
+</body>
+</html>
